@@ -1,0 +1,1 @@
+http://192.168.4.1/weatherstation/updateweatherstation.php?ID=TEST123&PASSWORD=TEST123&action=updateraww&realtime=1&rtfreq=5&dateutc=now&baromin=29.91&indoortempf=75.0&indoorhumidity=56&tempf=68.5&humidity=70&windspeedmph=3.1&windgustmph=7.0&winddir=180&rainin=0.01&dailyrainin=0.05&UV=2.5&solarradiation=250&dewptf=58.0&soiltemp1f=60.0&soilmoisture1=42&leafwetness1=0
